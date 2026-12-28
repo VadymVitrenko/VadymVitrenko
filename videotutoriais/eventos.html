@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Programação Orientada a Eventos</title>
+</head>
+<body>
+  <h1>Eventos em JavaScript</h1>
+
+  <!-- 1. Evento de clique -->
+  <button id="btn-clicar">Clica aqui (0)</button>
+
+  <hr>
+
+  <!-- 2. Evento de escrita em tempo real -->
+  <input type="text" id="campo-texto" placeholder="Escreve algo...">
+  <p>Estás a escrever: <span id="espelho"></span></p>
+
+  <hr>
+
+  <!-- 3. Evento de submissão de formulário -->
+  <form id="meu-formulario">
+    <input type="text" id="nome-utilizador" placeholder="O teu nome" required>
+    <button type="submit">Enviar</button>
+  </form>
+  <p id="mensagem-form"></p>
+
+  <script src="eventos.js"></script>
+</body>
+</html>

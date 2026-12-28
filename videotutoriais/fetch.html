@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Consumindo APIs com fetch()</title>
+</head>
+<body>
+  <h1>1, 2 e 3. Fetch GET com async/await e botão</h1>
+  <button id="btn-carregar">Carregar Publicações</button>
+  <ul id="lista-posts"></ul>
+
+  <hr>
+
+  <h1>4. Enviar dados para API (fetch POST)</h1>
+  <form id="form-post">
+    <input type="text" id="titulo-post" placeholder="Título da publicação" required>
+    <input type="text" id="corpo-post" placeholder="Conteúdo..." required>
+    <button type="submit">Enviar (POST)</button>
+  </form>
+  <p id="resposta-post"></p>
+
+  <script src="fetch.js"></script>
+</body>
+</html>
