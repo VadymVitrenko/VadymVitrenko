@@ -1,0 +1,26 @@
+main {
+  background-color: #f4f4f9;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  font-family: Arial, sans-serif;
+}
+
+section {
+  border: 1px solid grey;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  background-color: white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 8px;
+}
