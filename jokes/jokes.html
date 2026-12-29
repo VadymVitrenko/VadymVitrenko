@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>App Jokes</title>
+</head>
+<body>
+  <h1>App Jokes</h1>
+
+  <div>
+    <select id="filtro-tipo">
+      <option value="todos">Todos os tipos</option>
+    </select>
+
+    <input type="text" id="campo-pesquisa" placeholder="Pesquisar anedota...">
+  </div>
+
+  <ul id="lista-anedotas"></ul>
+
+  <dialog id="modal-anedota">
+    <h2 id="modal-pergunta"></h2>
+    <details id="detalhes-resposta">
+      <summary>Ver resposta</summary>
+      <p id="modal-resposta"></p>
+    </details>
+    <br>
+    <button id="btn-fechar">Fechar</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
