@@ -66,3 +66,5 @@ campoPesquisa.addEventListener('input', filtrar);
 btnFechar.addEventListener('click', () => modal.close());
 
 carregarAnedotas();
+
+
