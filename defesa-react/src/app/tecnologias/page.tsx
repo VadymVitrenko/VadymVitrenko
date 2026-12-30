@@ -1,5 +1,7 @@
 import React from "react";
 import tecnologias from "@/app/data/tecnologias.json";
+import ContadorPersonalizado from "../components/ContadorPersonalizado";
+
 
 interface Tecnologia {
   title: string;
@@ -40,7 +42,13 @@ export default function TecnologiasPage() {
               Rating: {"★".repeat(tech.rating)}
               {"☆".repeat(Math.max(0, 5 - tech.rating))} ({tech.rating}/5)
             </p>
+            <div className="mt-3">
+  <ContadorPersonalizado title={tech.title} />
+</div>
+
           </article>
+
+          
         ))}
       </div>
     </section>
